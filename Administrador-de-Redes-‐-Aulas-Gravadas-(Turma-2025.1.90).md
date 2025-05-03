@@ -1,5 +1,5 @@
 ##### SLIDES ######
-https://drive.google.com/drive/folders/1Ba_dHKLRZdaARoDYvjUhd5Fb2bOEnAWR?usp=sharing
+[Acesso as Aulas - *.PDF](https://drive.google.com/drive/folders/1Ba_dHKLRZdaARoDYvjUhd5Fb2bOEnAWR?usp=sharing)
 
 #### AULAS GRAVADAS #####
 1. Aula 1 | Turma_90 - Protocolos e Modelos | [Link Aula 1](https://netacad.webex.com/netacad/ldr.php?RCID=e04205998296d2ccc47461472fcb51d7)
