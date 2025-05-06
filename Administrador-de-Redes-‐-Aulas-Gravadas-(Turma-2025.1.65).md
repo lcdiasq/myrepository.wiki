@@ -7,4 +7,5 @@
 3. Aula 3 | Turma_65 - Camada Física (Prática PT e Config Roteadores) | [Link Aula 3](https://netacad.webex.com/netacad/ldr.php?RCID=08e9684cfbb32a804df6157f9346f624)
 4. Aula 4 | Turmas_65 - Configuração Inicial de Dispositivos (Packet Tracer) | [Link Aula 4](https://netacad.webex.com/netacad/ldr.php?RCID=ffce50922e6bcf27030ef874b1f8a27e)
 5. Aula 5 | Turmas_65 - Camada de Enlace e Comutação Ethernet | [Link Aula 5](https://netacad.webex.com/netacad/ldr.php?RCID=1149ae06371e9dc13357997545363970)
-6. Aula 6 | Turmas_90 - Sistemas Números na Rede | [Link Aula 6](https://netacad.webex.com/netacad/ldr.php?RCID=56ba3ac254888b6a7fa004305b633532)
+6. Aula 6 | Turmas_65 - Sistemas Números na Rede | [Link Aula 6](https://netacad.webex.com/netacad/ldr.php?RCID=56ba3ac254888b6a7fa004305b633532)
+6. Aula 7 | Turmas_65 - Sistemas Números na Rede | [Link Aula 7](https://netacad.webex.com/netacad/ldr.php?RCID=c243263bcee7e76cd5a8e75778f69aeb)
