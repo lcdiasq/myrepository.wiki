@@ -8,5 +8,7 @@
 4. Aula 4 | Turmas_90 - Configuração Inicial de Dispositivos (Packet Tracer) | [Link Aula 4](https://netacad.webex.com/netacad/ldr.php?RCID=ffce50922e6bcf27030ef874b1f8a27e)
 5. Aula 5 | Turmas_90 - Camada de Enlace e Comutação Ethernet | [Link Aula 5](https://netacad.webex.com/netacad/ldr.php?RCID=1149ae06371e9dc13357997545363970)
 6. Aula 6 | Turmas_90 - Sistemas Números na Rede | [Link Aula 6](https://netacad.webex.com/netacad/ldr.php?RCID=35143b72dfa840232e4a2b8720292f15)
-7. Aula 7 | Turmas_90 - Sistemas Números na Rede | [Link Aula 7](https://netacad.webex.com/netacad/ldr.php?RCID=cbda7b8f5c3fb40a992eab8303ab2225)
+7. Aula 7 | Turmas_90 - Camada de Rede | [Link Aula 7](https://netacad.webex.com/netacad/ldr.php?RCID=cbda7b8f5c3fb40a992eab8303ab2225)
+8. Aula 8 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 8](https://netacad.webex.com/netacad/ldr.php?RCID=9ab3e7898ee9b5be6f5f6ccf80436d19)
+
 
