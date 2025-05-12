@@ -12,5 +12,6 @@
 8. Aula 8 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 8](https://netacad.webex.com/netacad/ldr.php?RCID=9ab3e7898ee9b5be6f5f6ccf80436d19)
 9. Aula 9 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 9](https://netacad.webex.com/netacad/ldr.php?RCID=4f8faa31428ebe52f1b41aca53ea4eb2)
 10. Aula 10 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 10](https://netacad.webex.com/netacad/ldr.php?RCID=62b94e32d16f92a6e466324aba659865)
+11. Aula 11 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 11](https://netacad.webex.com/netacad/ldr.php?RCID=93aeac6011936a7e40b3b70186766dcd)
 
 
