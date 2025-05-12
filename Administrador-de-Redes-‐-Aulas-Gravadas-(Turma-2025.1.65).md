@@ -8,4 +8,7 @@
 4. Aula 4 | Turmas_65 - Configuração Inicial de Dispositivos (Packet Tracer) | [Link Aula 4](https://netacad.webex.com/netacad/ldr.php?RCID=ffce50922e6bcf27030ef874b1f8a27e)
 5. Aula 5 | Turmas_65 - Camada de Enlace e Comutação Ethernet | [Link Aula 5](https://netacad.webex.com/netacad/ldr.php?RCID=1149ae06371e9dc13357997545363970)
 6. Aula 6 | Turmas_65 - Sistemas Números na Rede | [Link Aula 6](https://netacad.webex.com/netacad/ldr.php?RCID=56ba3ac254888b6a7fa004305b633532)
-6. Aula 7 | Turmas_65 - Sistemas Números na Rede | [Link Aula 7](https://netacad.webex.com/netacad/ldr.php?RCID=c243263bcee7e76cd5a8e75778f69aeb)
+7. Aula 7 | Turmas_65 - Camada de Rede e Endereçamento IPv4 | [Link Aula 7](https://netacad.webex.com/netacad/ldr.php?RCID=c243263bcee7e76cd5a8e75778f69aeb)
+8. Aula 8 | Turmas_65 - Endereçamento IPv4 e Mascara de Subrede | [Link Aula 8](https://netacad.webex.com/netacad/ldr.php?RCID=a00093eb2e86f4341bef20abbb6aca01)
+9. Aula 9 | Turmas_65 - Endereçamento IPv4 e Mascara de Subrede Parte 2 | [Link Aula 9](https://netacad.webex.com/netacad/ldr.php?RCID=39fd305c464b9c2dcbf1049e70da5097)
+10. Aula 9 | Turmas_65 - Configuração Inicial de Roteador | [Link Aula 10](https://netacad.webex.com/netacad/ldr.php?RCID=39fd305c464b9c2dcbf1049e70da5097)
