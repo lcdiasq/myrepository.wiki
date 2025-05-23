@@ -14,4 +14,4 @@
 10. Aula 10 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 10](https://netacad.webex.com/netacad/ldr.php?RCID=62b94e32d16f92a6e466324aba659865)
 11. Aula 11 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 11](https://netacad.webex.com/netacad/ldr.php?RCID=93aeac6011936a7e40b3b70186766dcd)
 12. Aula 12 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Estático) | [Link Aula 12](https://netacad.webex.com/netacad/ldr.php?RCID=c5a197d5415d9379db60f2f0d71a7233)
-
+13. Aula 13 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Estático Default) | [Link Aula 13](https://netacad.webex.com/netacad/ldr.php?RCID=fa477151b60f844ad827afb6e2f527c7)
