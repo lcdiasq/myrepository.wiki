@@ -14,3 +14,5 @@
 10. Aula 10 | Turmas_65 - Configuração Inicial de Roteador | [Link Aula 10](https://netacad.webex.com/netacad/ldr.php?RCID=56ebfa4269029a423f2c2029d65a0839)
 11. Aula 11 | Turmas_65 - Endereçamento IPv4 e Mascara de Subrede Parte 3 | [Link Aula 11](https://netacad.webex.com/netacad/ldr.php?RCID=e015e5c57c9ecb77d7fba00548d0754e)
 12. Aula 12 | Turmas_65 - Fundamentos de Roteamento e Encaminhamento (Estático) | [Link Aula 12](https://netacad.webex.com/netacad/ldr.php?RCID=3d93be4f1ccb939d54c3dddf3cc1aa45)
+13. Aula 13 | Turmas_65 - Fundamentos de Roteamento e Encaminhamento (Estático Default) | [Link Aula 13](https://netacad.webex.com/netacad/ldr.php?RCID=8e9884d895a7568e2f8e2dd8faac299b)
+14. Aula 14 | Turmas_65 - Fundamentos de Roteamento e Encaminhamento (Dinamico | OSPF) | [Link Aula 13](https://netacad.webex.com/netacad/ldr.php?RCID=b480ac3bc7013769382585224b5e8754)
