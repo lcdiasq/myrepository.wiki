@@ -18,3 +18,4 @@
 14. Aula 14 | Turmas_65 - Fundamentos de Roteamento e Encaminhamento (Dinamico | OSPF Mono Area) | [Link Aula 14](https://netacad.webex.com/netacad/ldr.php?RCID=b480ac3bc7013769382585224b5e8754)
 15. Aula 15 | Turmas_65 - Fundamentos de Roteamento e Encaminhamento (Dinamico | OSPF MultiArea) | [Link Aula 15](https://netacad.webex.com/netacad/ldr.php?RCID=a669167e0c2a4cb3c62699a5bb81e73e)
 16. Aula 16 | Turmas_65 - Fundamentos de Roteamento e Encaminhamento (Dinamico + Estático) | [Link Aula 16](https://netacad.webex.com/netacad/ldr.php?RCID=1ec5169a32afd607105900f78a8c811b)
+17. Aula 17 | Turmas_65 - VLANs e Roteamento Inter VLANs | [Link Aula 17](https://netacad.webex.com/netacad/ldr.php?RCID=1e5f13678e245e68cc0169a3739020c1)
