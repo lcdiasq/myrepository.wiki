@@ -15,4 +15,6 @@
 11. Aula 11 | Turmas_90 - Camada de Rede e Endereçamento de Rede | [Link Aula 11](https://netacad.webex.com/netacad/ldr.php?RCID=93aeac6011936a7e40b3b70186766dcd)
 12. Aula 12 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Estático) | [Link Aula 12](https://netacad.webex.com/netacad/ldr.php?RCID=c5a197d5415d9379db60f2f0d71a7233)
 13. Aula 13 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Estático Default) | [Link Aula 13](https://netacad.webex.com/netacad/ldr.php?RCID=fa477151b60f844ad827afb6e2f527c7)
-14. Aula 14 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Dinâmico | OSPF MultiArea) | [Link Aula 14](https://netacad.webex.com/netacad/ldr.php?RCID=b576fbdf564137b6cb601e341d212182)
+14. Aula 14 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Dinâmico | OSPF Mono) | [Link Aula 14](https://netacad.webex.com/netacad/ldr.php?RCID=b576fbdf564137b6cb601e341d212182)
+15. Aula 15 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Dinâmico | OSPF MultiArea) | [Link Aula 15](https://netacad.webex.com/netacad/ldr.php?RCID=404df8d96fa069ef2581db9530a3a4c9)
+16. Aula 16 | Turmas_90 - Roteamento Dinamico + Estático | VLANs | [Link Aula 16](https://netacad.webex.com/netacad/ldr.php?RCID=9d8ee9c6e6d1dbfd13e64d3fda5226b8)
