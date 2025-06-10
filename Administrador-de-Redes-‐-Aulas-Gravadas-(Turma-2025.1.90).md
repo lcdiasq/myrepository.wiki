@@ -18,3 +18,4 @@
 14. Aula 14 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Dinâmico | OSPF Mono) | [Link Aula 14](https://netacad.webex.com/netacad/ldr.php?RCID=b576fbdf564137b6cb601e341d212182)
 15. Aula 15 | Turmas_90 - Roteamento e Encaminhamento de Pacotes (Dinâmico | OSPF MultiArea) | [Link Aula 15](https://netacad.webex.com/netacad/ldr.php?RCID=404df8d96fa069ef2581db9530a3a4c9)
 16. Aula 16 | Turmas_90 - Roteamento Dinamico + Estático | VLANs | [Link Aula 16](https://netacad.webex.com/netacad/ldr.php?RCID=9d8ee9c6e6d1dbfd13e64d3fda5226b8)
+17. Aula 17 | Turmas_90 - Turma_90 - NAT (Static, Dynamic, PAT) | [Link Aula 17](https://netacad.webex.com/netacad/ldr.php?RCID=888c4c6dff705573efe5f02c397895e5)
