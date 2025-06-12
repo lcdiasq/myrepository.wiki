@@ -20,3 +20,4 @@
 16. Aula 16 | Turmas_65 - Fundamentos de Roteamento e Encaminhamento (Dinamico + Estático) | [Link Aula 16](https://netacad.webex.com/netacad/ldr.php?RCID=1ec5169a32afd607105900f78a8c811b)
 17. Aula 17 | Turmas_65 - VLANs e Roteamento Inter VLANs | [Link Aula 17](https://netacad.webex.com/netacad/ldr.php?RCID=1e5f13678e245e68cc0169a3739020c1)
 18. Aula 18 | Turmas_65 - Turma_65 - NAT (Static, Dynamic, PAT) | [Link Aula 18](https://netacad.webex.com/netacad/ldr.php?RCID=c7864866f22c756c0972fc1b82140f09)
+19. Aula 19 | Turmas_65 - Turma_65 - Endereçamento IPv6 | [Link Aula 19](https://netacad.webex.com/netacad/ldr.php?RCID=ce6cd90593c5e1f5efe04a954d57b9b0)
