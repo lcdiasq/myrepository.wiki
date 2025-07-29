@@ -1,0 +1,1 @@
+CCNA(ITN) - AS REDES DE HOJE - AULA-1_29-07-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=923f377159a4632813097830a1d9598d)
