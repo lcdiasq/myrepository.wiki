@@ -4,5 +4,8 @@
 4. CCNA(ITN) - CAMADA FÍSICA - AULA-4_31-07-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=b37d46141d4374798fd02ddc8e13b839)
 5. CCNA(ITN) - SISTEMAS NUMÉRICOS - AULA-5_01-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=5c7e5d378c698a213bae28233f05a5a3)
 6. CCNA(ITN) - CAMADA DE DATA LINK E COMUTAÇÃO ETHERNET - AULAS-6-7_05-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=cf6354562299ac468ce1211df4c99322)
+7. CCNA(ITN) - CAMADA DE REDE - AULAS-8_06-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=4f013395c39f96686261cc60850324ee)
+8. CCNA(ITN) - ARP RESOLUÇÃO DE ENDEREÇOS - AULAS-9_07-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=603587e55778e835e9a5b87ba07a8688)
+9. CCNA(ITN) - CONFIGURAÇÃO BÁSICA DE ROTEADOR - AULAS-10_08-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=c781138281ce137299c674086202c6ea)
 
 
