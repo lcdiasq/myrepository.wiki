@@ -7,5 +7,9 @@
 7. CCNA(ITN) - CAMADA DE REDE - AULAS-8_06-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=4f013395c39f96686261cc60850324ee)
 8. CCNA(ITN) - ARP RESOLUÇÃO DE ENDEREÇOS - AULAS-9_07-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=603587e55778e835e9a5b87ba07a8688)
 9. CCNA(ITN) - CONFIGURAÇÃO BÁSICA DE ROTEADOR - AULAS-10_08-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=c781138281ce137299c674086202c6ea)
+10. CCNA(ITN) - ENDEREÇAMENTO IPV4 - AULAS-11_PARTE-1_11_08-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=cb4647f12b892b161190b4d3faff21b0)
+11. CCNA(ITN) - ENDEREÇAMENTO IPV4 - AULAS-11_PARTE-2_12_08-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=6df4b472f41628955b6e7e466c9c5f0e)
+
+
 
 
