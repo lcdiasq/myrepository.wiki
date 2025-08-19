@@ -11,3 +11,5 @@
 11. CCNA(ITN) - ENDEREÇAMENTO IPV4 - AULAS-11_PARTE-2_12_08-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=6df4b472f41628955b6e7e466c9c5f0e)
 12. CCNA(ITN) - ENDEREÇAMENTO IPV4 - AULAS-11_PARTE-3_13-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=3c31526d85761122e0792e6f5d53be88)
 13. CCNA(ITN) - ENDEREÇAMENTO IPV6 - AULAS-12_PARTE-1_13-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=6237a3e70b20cce249ba8bd05f3c3c3c)
+14. CCNA(ITN) - ENDEREÇAMENTO IPV6 - AULAS-12_PARTE-2_18-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=22b882a06f97dd808a229e565c143e9c)
+15. CCNA(ITN) - ICMP & ICMPv6 - AULAS-13_PARTE_18-08-2025 | Link Video Aula: [Clique Aqui](https://netacad.webex.com/netacad/ldr.php?RCID=b75017561edaf2a55b59aecf541cebc9)
